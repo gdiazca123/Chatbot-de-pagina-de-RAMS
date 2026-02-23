@@ -6,7 +6,7 @@ const respuestas = require('./respuestas.json');
 app.use(express.json());
 
 // ✅ TOKEN DE FACEBOOK (Asegúrate de poner el de la nueva página si cambiaste, o usa este si es el mismo)
-const PAGE_ACCESS_TOKEN = "EAAX3QnCnj44BQ0ggD84NGNP269zeaiApTFcjDwRxH8dFN9MWJZBT9cB4P7IxFz89t3CHVzaNr1i3fFXf0p2ywMr9BJpg9RfXJfdmAnzZCrFZCHZCKlD3d4WF5AWdukoEWiA7Awwicsn3X6NtSKhkO1TzQZA9Y3GiBjKHqQaU0V3lxEDlfftcH7I9Pt1jZBYL7b8BZBTDKJcAQZDZD";
+const PAGE_ACCESS_TOKEN = "EAApUKgVibjEBQ39ZCQ45oZB8ZAGigdZBo3OeIwLb2CQCfTNay3BZCdnVMOVZB0k6LyzNHMj0BtZCd0iOcFBmgWJG9ZAFdkGPIlSfZB8xVWwjucSh6hxQ27ZC601gDdunrfNjRK7kcZCPDqLgQbom5z8fPQo7D3aTQXh4iB9ds0cFzBxrWZAZALcz0NWLzwcfNUqdIFRYJi3wiJVoFl2ZA1iisHtKKNbAQZD";
 
 // --- VERIFICACIÓN PARA FACEBOOK ---
 app.get('/webhook', (req, res) => {
@@ -100,4 +100,5 @@ function enviarMensaje(sender_psid, respuesta) {
 const PORT = process.env.PORT || 10000; 
 app.listen(PORT, '0.0.0.0', () => {
     console.log(`🚀 Servidor abierto y escuchando en puerto ${PORT}`);
+
 });
