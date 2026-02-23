@@ -1,0 +1,73 @@
+{
+  "mensajes_sistema": {
+    "bienvenida": "¡Hola! Qué gusto saludarte, te habla Gabriel Diaz. Cuéntame, ¿en qué te puedo colaborar hoy? Manejamos desde repotenciación de equipos y venta de RAM por unidad, hasta importación directa en contenedores. ¿Qué estás buscando?"
+  },
+  "productos": [
+    {
+      "categoria": "interes_outbound_mayorista",
+      "items": [
+        {
+          "keywords": ["estoy interesado", "me interesa el lote", "cotizar lote", "precio del lote", "al por mayor", "mayorista", "contenedor", "contenedores", "lotes", "importacion", "importación", "gran cantidad"],
+          "respuesta": "¡Excelente! Muchas gracias por el interés. Te cuento que nosotros somos importadores directos. Manejamos despachos desde unidades hasta contenedores de 20 y 40 pies, con transacciones 100% seguras y referencias comprobables en el mercado. Dame un segundito, reviso los listados de importación y el inventario que nos acaba de llegar a bodega, y ya mismo te hablo para que coticemos y negociemos. 🤝"
+        }
+      ]
+    },
+    {
+      "categoria": "repotenciacion_y_asesoria",
+      "items": [
+        {
+          "keywords": ["repotenciar", "lento", "actualizar", "mejorar", "mas rapido", "más rápido", "repotenciacion", "se traba", "optimizar"],
+          "respuesta": "Si notas tu equipo lento, lo ideal es hacerle una buena repotenciación (aumentar la memoria RAM o ponerle un Disco Sólido SSD). Yo mismo te entrego las piezas ensayadas y garantizadas. Escríbeme el modelo exacto de tu portátil o PC, o mándame una foto de la etiqueta. Dame un momento para revisarlo detalladamente y te digo exactamente qué le sirve para dejarlo volando. 🚀"
+        }
+      ]
+    },
+    {
+      "categoria": "ram_ddr4_detallada",
+      "items": [
+        {
+          "keywords": ["ddr4"],
+          "respuesta": "¡Perfecto! Tengo un excelente inventario en RAM DDR4 para PC y portátil. Manejamos marcas top (Adata, Samsung, Kingston, Xue, SK hynix).\n\nPara portátil manejamos estas opciones:\n🔹 8GB (2400 a 3200MHz): Desde $120.000 hasta $150.000\n🔹 16GB (2400 a 3200MHz): Desde $240.000 hasta $270.000\n\n¿De cuántas gigas la necesitas y para qué equipo? Dame un momento, confirmo el stock exacto en bodega y te doy el mejor precio. 💻"
+        }
+      ]
+    },
+    {
+      "categoria": "ram_ddr5_y_ddr3",
+      "items": [
+        {
+          "keywords": ["ddr3"],
+          "respuesta": "Claro que sí, manejo RAM DDR3 tanto para PC de escritorio como para portátil. Todas las entrego totalmente ensayadas y garantizadas. Déjame saber si buscas de 4GB u 8GB, dame un segundito y te confirmo disponibilidad para que pases por ella o te la enviemos. ✅"
+        },
+        {
+          "keywords": ["ddr5"],
+          "respuesta": "Sí señor, ya estamos manejando el nuevo estándar DDR5 para equipos de última generación, tanto para PC como para portátil. ¿Qué capacidad y bus de velocidad estás buscando exactamente? Dame un momento, te reviso el inventario y te paso el dato. ⚡"
+        },
+        {
+          "keywords": ["ram", "memoria"],
+          "respuesta": "Manejo memorias RAM para PC y portátil en todas las tecnologías (DDR3, DDR4 y DDR5). Importación directa al detal y al por mayor. ¿Sabes exactamente qué tipo de RAM usa tu equipo o prefieres que te ayude a validarlo? Escríbeme el modelo y dame un segundo para revisarlo. 🔍"
+        }
+      ]
+    },
+    {
+      "categoria": "discos_solidos_ssd",
+      "items": [
+        {
+          "keywords": ["ssd", "m.2", "nvme", "disco solido", "almacenamiento", "disco duro"],
+          "respuesta": "¡Claro! Para el almacenamiento y velocidad tengo Discos Sólidos (SSD) totalmente nuevos y garantizados (marcas Kingpec y Walram):\n*️⃣ M.2 SATA 256GB: $130.000 / $150.000\n*️⃣ NVMe 256GB: $120.000\n*️⃣ NVMe 512GB: $200.000\n*️⃣ NVMe 1TB: $400.000\n\n¿Para qué equipo lo buscas? Dame un segundito, ya entro al chat y te asesoro para confirmar cuál es compatible con tu máquina. 🚀"
+        }
+      ]
+    },
+    {
+      "categoria": "cierre_y_paso_a_humano",
+      "items": [
+        {
+          "keywords": ["si quiero", "continuar", "precio", "cuanto vale", "cuánto vale", "donde estan", "ubicacion", "comprar", "lo llevo", "para comprar", "nequi", "bancolombia", "pagar", "transferencia", "domicilio", "contraentrega"],
+          "respuesta": "¡Listo, perfecto! Dame un momento por favor, ya reviso todo de mi lado, te doy el precio final y cuadramos la entrega (yo estoy frente al Campín, en la Cra 30 #53-73, o coordinamos el domicilio/contraentrega). 🤝 \n\nSi ves que me demoro un par de minutos en responderte, déjame tu número de WhatsApp aquí mismo y te escribo directo para que cerremos el negocio."
+        },
+        {
+          "keywords": ["tengo una pregunta", "tengo una duda", "asesor", "hablar con alguien", "como es el proceso"],
+          "respuesta": "¡Claro que sí! Dame un momento, ya mismo dejo lo que estoy haciendo, leo tu pregunta y te respondo personalmente para aclararte todo. 🤝"
+        }
+      ]
+    }
+  ]
+}
